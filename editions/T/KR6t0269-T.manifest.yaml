@@ -1,0 +1,130 @@
+canonical_identifier: bkk:krp/KR6t0269/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0269/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0269_001-T.yaml, hash: 'sha256:90347e21a7bf973d993e6c6dd481bcd775943530c66ad2fb1eadec92992dbe28'}
+  - {seq: 2, filename: KR6t0269_002-T.yaml, hash: 'sha256:a3afe25849defac24d26cf82c5089e2525d931f5c25002c4cba5174d4702909c'}
+  - {seq: 3, filename: KR6t0269_003-T.yaml, hash: 'sha256:36b403df1d3de875e0f1ecc65b13711e1a5b5f782f58e5c7e4cc4041f8c2fd91'}
+  - {seq: 4, filename: KR6t0269_004-T.yaml, hash: 'sha256:7170196950575d81cf5c94a84c7788fb6e2e54fae4013bed3c2552564187a0af'}
+  - {seq: 5, filename: KR6t0269_005-T.yaml, hash: 'sha256:1a3df248f7f926cd5305ce6bdf83ae74fef31a138224aa5e92f2eb32504a9351'}
+  - {seq: 6, filename: KR6t0269_006-T.yaml, hash: 'sha256:31cffbfc52de231077f4d1aac9f7694a77536dade676275e0caaad54caa9578f'}
+  - {seq: 7, filename: KR6t0269_007-T.yaml, hash: 'sha256:59bbc371c1666c960031f240dc02d2ab0dd24de3ef7df5ea9c358b6a1e7b5ca1'}
+  - {seq: 8, filename: KR6t0269_008-T.yaml, hash: 'sha256:2af2110677fe90735cdea2e2c1165f84fa213e60e07545232ecfdd3474e031a1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0269_001-T.markers.yaml, hash: 'sha256:21fca72c2db71bce50f525639449eeaac78d9b969abad19b5d72da64026e8726'}
+  - {seq: 2, role: markers, filename: assets/KR6t0269_002-T.markers.yaml, hash: 'sha256:68ba064961120babe0b38c402a58c421a5e645eeba0cbad5f52efe6519af2e0e'}
+  - {seq: 3, role: markers, filename: assets/KR6t0269_003-T.markers.yaml, hash: 'sha256:ce761307846729427848854e2a76aed99e5674031757370a6976cac65264b250'}
+  - {seq: 4, role: markers, filename: assets/KR6t0269_004-T.markers.yaml, hash: 'sha256:91da118f62356a65d6b23d85414b09e1545708b1af50d53106df6141e97ea313'}
+  - {seq: 5, role: markers, filename: assets/KR6t0269_005-T.markers.yaml, hash: 'sha256:6b0249c4b93e00031bb0200ba0c63b59558e2f2e7c3d0a9a0f1715cb5538a93e'}
+  - {seq: 6, role: markers, filename: assets/KR6t0269_006-T.markers.yaml, hash: 'sha256:4dec523d050f0bbf5a7fe6024295a0be27f38a1bf0701083baaf5ff2a42c0270'}
+  - {seq: 7, role: markers, filename: assets/KR6t0269_007-T.markers.yaml, hash: 'sha256:1c7b2477ad80d7f1dfb66af6b2d9d5410fafbed56eb654ca27eb32918286aee3'}
+  - {seq: 8, role: markers, filename: assets/KR6t0269_008-T.markers.yaml, hash: 'sha256:2392a2349db866966aeeff5858ea092d793153c1545d68178aaa01c93c0329e6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 998
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6103
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13772
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9269
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12424
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10366
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 178
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9226
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6t0269_T_008-0093c17.h.8
+    span:
+    - body
+    - 0
+    - 9226
+  label: 佛徳大通禪師愚中和尚語録
+  type: section
+  level: 2
+metadata:
+  title: 大通禪師語録
+  identifiers:
+    krp: KR6t0269
+    canon: T
+    vol: '81'
+    'no': '2563'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0269.xml
+  edition:
+    short: T
+hash: sha256:016c4bc88988a8fd9ad490067e1b8480454b1cc4aa30e8c3814e72b93f79fba8

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6t0269/t/v1/juan/7
+seq: 7
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 佛徳大通禪師愚中和尚年譜金鰲山頂楊子江心藏身屏跡攀高釣深平呑佛祖眇視古今一生家活掩不得煨芋香散傍台襟敬奉鈞命謹賛老比丘禪英拜書右南禪靈仲英公賛見存丹之金山霞谷養眞百拜謄寫勅晦迹韜光以安心空門是道人之本志立號易名以褒寵旌異是王者之良規丹州路金山愚中和尚者賡靈山單傳正音得少室密付的旨雖寄身於林壑而名喧宇宙其道甚尊顯心切慕之諡曰佛徳大通禪師應永十六年九月十四日
+  hash: sha256:fafa011966c2ce91d62a281c42a9483e7702bc77928d0285f3de4707986550f1
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6t0269_T_006-0084a19.h.6}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0269_T_007-0093c01.h.7, level: 2, head_text: 佛徳大通禪師愚中和尚年譜}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0269_T_007-0093c01.h.7}
+metadata:
+  title: 大通禪師語録
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0269.xml
+hash: sha256:59bbc371c1666c960031f240dc02d2ab0dd24de3ef7df5ea9c358b6a1e7b5ca1

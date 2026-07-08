@@ -1,0 +1,135 @@
+canonical_identifier: bkk:krp/KR6t0269/v1
+canonical_location: https://kanripo.org/bkk/KR6t0269/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0269_001.yaml, hash: 'sha256:a595638834fdae29f034c9179b8e7b4a7dd5882b22eb3beaf4dece9b394dd4d0'}
+  - {seq: 2, filename: KR6t0269_002.yaml, hash: 'sha256:2184ac4fe9cb1f434a2ec782e74422fa94129d11c7d4f90583775ecd20ffa6c7'}
+  - {seq: 3, filename: KR6t0269_003.yaml, hash: 'sha256:4242b797c4b8a31cf44986cc3a939b68aa645b82f1f0ed6e6f3b936da9a55e31'}
+  - {seq: 4, filename: KR6t0269_004.yaml, hash: 'sha256:8147f8e2d64f8eb216e2567fe583694d0143e0b49af47559901a399b7d777698'}
+  - {seq: 5, filename: KR6t0269_005.yaml, hash: 'sha256:f114929e26e77f29175b0b4a5fcd6c581647c308b6a04c279c501e75a2939851'}
+  - {seq: 6, filename: KR6t0269_006.yaml, hash: 'sha256:48ba8ed171c5b545d93e81022896bc5a99a08042c9a9817df4e30e6c390cb406'}
+  - {seq: 7, filename: KR6t0269_007.yaml, hash: 'sha256:be5fbf9c3bfba8f50e6e7755f9884f3488868b55b0652fadb1d2cbecc66f868d'}
+  - {seq: 8, filename: KR6t0269_008.yaml, hash: 'sha256:f46ce84b9e4dcc9a243ed35e8d0b695efc5af47e85d2cb0e64b2364d733de3d3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0269_001.markers.yaml, hash: 'sha256:0819a4a1aceb629b158e8b0f5ae91a6038e515a086f6baf1a242cfb50bc585b8'}
+  - {seq: 2, role: markers, filename: assets/KR6t0269_002.markers.yaml, hash: 'sha256:97b66b26eacfbc7ffdf0b8c248733dac7ac409777a54ac0a92fd7fe48efc1062'}
+  - {seq: 3, role: markers, filename: assets/KR6t0269_003.markers.yaml, hash: 'sha256:fda63da0cfb7db2d6095d39fe275143e6b5e11961c28a7d857a2bb41d2e9b67d'}
+  - {seq: 4, role: markers, filename: assets/KR6t0269_004.markers.yaml, hash: 'sha256:8a8f6f9c41774f43ee6b299c4f6907325be80a4b140313fdfda90f9bd6dda561'}
+  - {seq: 5, role: markers, filename: assets/KR6t0269_005.markers.yaml, hash: 'sha256:edaf22aed4749fd5a2fcda556c782f5dc1bc10db962b0cfc56714733325b447b'}
+  - {seq: 6, role: markers, filename: assets/KR6t0269_006.markers.yaml, hash: 'sha256:159af1edaa02c4ec140cb3d6c6cbbb81bbe2a8f314e11710d12dbe3646e66173'}
+  - {seq: 7, role: markers, filename: assets/KR6t0269_007.markers.yaml, hash: 'sha256:5dcbf125e75778ae6840a8982a3dac48c2ab4cbf12d7e5f1c7cf6cbd41f02af8'}
+  - {seq: 8, role: markers, filename: assets/KR6t0269_008.markers.yaml, hash: 'sha256:e00113dfc76a5839b556b4e552e207bde621967a98c31dc6fd2d65ff96e66512'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 998
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6103
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13772
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9269
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12424
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10366
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 178
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9226
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6t0269_T_008-0093c17.h.8
+    span:
+    - body
+    - 0
+    - 9226
+  label: 佛徳大通禪師愚中和尚語録
+  type: section
+  level: 2
+metadata:
+  title: 大通禪師語録
+  identifiers:
+    krp: KR6t0269
+    canon: T
+    vol: '81'
+    'no': '2563'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0269.xml
+  edition:
+    short: bkk
+hash: sha256:f40ecb1b4de2a3eda619f9dcbdecfd1f22cc38ddddb445a54cd3f189b4102db2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
